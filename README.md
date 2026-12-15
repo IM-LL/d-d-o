@@ -4,7 +4,7 @@ Low-cost farm water sensor with a weather-style app for Al Dhafra farmers.
 Team: dìdào | Track 1: Environment
 
 ## The problem
-Farmers in Al Dhafra (UAE) often find out about a water shortage only after
+Farmers in Al Dhafra (UAE) often find out about a water shortage only after 
 their date palms and crops are already stressed. Heat, salty water and falling
 groundwater make it worse.
 
