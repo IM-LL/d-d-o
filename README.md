@@ -82,10 +82,3 @@ Rules for the screen:
 - Arabic and English
 - Works on a phone
 
-## Plan
-- 10 Dec: plan, repo, screen design, data format
-- 11 Dec: Firebase + website with fake data
-- 12 Dec: live sensor data + USB backup
-- 13 Dec: shortage rules + 6 zones + help list
-- 14 Dec: test with real people, fix problems, record video
-- 15 Dec: submit
