@@ -1,4 +1,4 @@
-# Ghayth Al Dhafra
+# dìdào
 
 Low-cost farm water sensor with a weather-style app for Al Dhafra farmers.
 Team: dìdào | Track 1: Environment
